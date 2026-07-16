@@ -192,8 +192,5 @@ Pick a few of following and complete them:
 
 7. Modify the YAML header of this document so it generates an `html_document` with a table of contents with a depth of 2. Try to change the depth to 1, then to 3. Do they both work? What do you need to modify in the document so that both work correctly?
 
-8. Knit this document as html, md, and pdf at the same time. Add a table of contents to all of them.
+8. Add the following two global code options to this document: set a default figure width and height, and enable caching for all chunks.
 
-9. Add the following two global code options to this document: set a default figure width and height, and enable caching for all chunks.
-
-10. Create a new named code chunk that plots the distribution of `youth` ages separately by sex (hint: `facet_wrap()`), with `cache = TRUE`. Knit twice and compare how long the second knit takes. Then change the binwidth and knit again: does the cache update?
